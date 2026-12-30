@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Abhra
 
-<!--
-**Abhra-HaulabDev/Abhra-HaulabDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn everyday warehouse problems into simple tools.
 
-Here are some ideas to get you started:
+I work with purchase orders, shipments and stock, so I know where
+time gets lost. I design tools that make the next step clear, and
+I build them with the help of AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- Warehouse and shipping workflows
+- Dashboards that show what needs attention first
+- Replacing manual spreadsheet work with simple screens
+
+### What I use
+Google Apps Script · JavaScript · HTML and CSS · Google Sheets
+
+### Haulab
+I'm the founder of [Haulab](https://github.com/haulab), smart tools
+for warehouses and shipping.
